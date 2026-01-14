@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina principal da ficha</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/index.css">   
+</head>
+<body>
+
+<!-- Cabeçalho da página inicio-->
+    <header class="cabecalho">
+            <h1 class="cabecalho-h1"> Ficha de RPG Customizavel </h1>
+
+        <!--Section cabecalho -->
+            <section class="cabecalho-secao">
+                <button class="cabecalho-elementos">
+                    <h2>Inventário</h2>
+                </button>
+
+                <button class="cabecalho-elementos">
+                    <h2>Diário</h2>
+                </button>
+
+                <button class="cabecalho-elementos">
+                    <h2>Configuracoes</h2>
+                </button>
+            </section>
+        <!-- Fim da section cabecalho -->
+
+    </header>
+<!-- Fim do cabeçalho da página-->
+
+    <!-- Conteúdo principal da página inicio -->
+    <main>
+        <section class="container ficha-rpg">
+            <div class="row justify-content-center align-items-start">
+
+                <section class="main-elementos-ficha col-md-6">
+
+                    <div>
+                        <div class="main-elemento barra-preta">
+                            <span class="barra"></span>
+                            <label class="main-elemento-nome">Nome:</label>
+                            <input class="campo-linha" type="text">
+                        </div>
+                        
+                        <div class="main-elemento barra-preta">
+                            <span class="barra"></span>
+                            <label class="main-elemento-nome">Raça:</label>
+                            <input class="campo-linha" type="text">
+                        </div>
+
+                        <div class="main-elemento barra-preta">
+                            <span class="barra"></span>
+                            <label class="main-elemento-nome">Classe:</label>
+                            <input class="campo-linha" type="text">
+                        </div>
+
+                        <div class="main-elemento barra-preta">
+                            <span class="barra"></span>
+                            <label class="main-elemento-nome">Origem:</label>
+                            <input class="campo-linha" type="text">
+                        </div>
+  
+                    </div>
+                </section>
+
+                <div class="imagem-personagem col-md-6 mx-auto">
+                 <label class="imagem-label">
+                    <input type="file" accept="image/*" id="uploadImagem">
+                    <span>Imagem do Personagem</span>
+                 </label>
+
+                 <img id="previewImagem" alt="Imagem do personagem">
+                </div>
+
+            <section class="secao-02">
+            <!-- Atributos inicio-->
+                <div class="main-atributos">
+                    <h4 class="sub-titulo">Atributos</h4>
+
+                    <!-- Atributo 1-->
+                    <div class="atributo-x">
+                        <div>
+                            <input class="caixinha-preta" type="number" min="0" max="9">
+                        </div>
+
+                        <div>
+                            <input class="nome-atributo" type="text" placeholder="FORTITUDE">
+                        </div>
+                    </div>
+                    <!-- Atributo 1 fim-->
+
+                    <!-- Atributo 1-->
+                    <div class="atributo-x">
+                        <div>
+                            <input class="caixinha-preta" type="number" min="0" max="9">
+                        </div>
+
+                        <div>
+                            <input class="nome-atributo" type="text" placeholder="FORTITUDE">
+                        </div>
+                    </div>
+                    <!-- Atributo 1 fim-->
+
+                    <!-- Atributo 1-->
+                    <div class="atributo-x">
+                        <div>
+                            <input class="caixinha-preta" type="number" min="0" max="9">
+                        </div>
+
+                        <div>
+                            <input class="nome-atributo" type="text" placeholder="FORTITUDE">
+                        </div>
+                    </div>
+                    <!-- Atributo 1 fim-->
+
+                    <!-- Atributo 1-->
+                    <div class="atributo-x">
+                        <div>
+                            <input class="caixinha-preta" type="number" min="0" max="9">
+                        </div>
+
+                        <div>
+                            <input class="nome-atributo" type="text" placeholder="FORTITUDE">
+                        </div>
+                    </div>
+                    <!-- Atributo 1 fim-->
+
+                    <!-- Atributo 1-->
+                    <div class="atributo-x">
+                        <div>
+                            <input class="caixinha-preta" type="number" min="0" max="9">
+                        </div>
+
+                        <div>
+                            <input class="nome-atributo" type="text" placeholder="FORTITUDE">
+                        </div>
+                    </div>
+                    <!-- Atributo 1 fim-->
+
+                     <!-- Atributo 1-->
+                    <div class="atributo-x">
+                        <div>
+                            <input class="caixinha-preta" type="number" min="0" max="9">
+                        </div>
+
+                        <div>
+                            <input class="nome-atributo" type="text" placeholder="FORTITUDE">
+                        </div>
+                    </div>
+                    <!-- Atributo 1 fim-->
+
+                </div>
+                <!-- Atributos fim-->
+
+                <!-- Habilidades inicio-->
+                <div class="main-habilidades">
+                    <h4 class="sub-titulo">Habilidades</h4>
+
+                    <div>
+                        <input class="nome-atributo" type="text" placeholder="BOLA DE FOGO">
+                    </div>
+
+                    <div>
+                        <input class="nome-atributo" type="text" placeholder="BOLA DE FOGO">
+                    </div>
+
+                    <div>
+                        <input class="nome-atributo" type="text" placeholder="BOLA DE FOGO">
+                    </div>
+
+                    <div>
+                        <input class="nome-atributo" type="text" placeholder="BOLA DE FOGO">
+                    </div>
+
+                    <div>
+                        <input class="nome-atributo" type="text" placeholder="BOLA DE FOGO">
+                    </div>
+
+                    <div>
+                        <input class="nome-atributo" type="text" placeholder="BOLA DE FOGO">
+                    </div>
+
+                </div>
+                <!-- Habilidades fim-->
+
+                </section>
+                <!-- Secao-02 Fim -->
+
+            </div>
+        </section>
+
+    </main>
+    <!-- Fim do conteúdo principal da página -->
+
+    <!-- Rodapé da página inicio-->
+    <footer>
+        <p class="rodape-p" style="justify-content: center; display: flex;"> &copy; 2026 Ficha de RPG Customizavel. Todos os direitos reservados. </p>
+    </footer>
+    <!-- Fim do rodapé da página-->
+
+    <script src="js/index.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

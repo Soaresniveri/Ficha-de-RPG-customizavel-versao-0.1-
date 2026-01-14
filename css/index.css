@@ -1,0 +1,208 @@
+/* Reset de estilos básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Reset de estilos básicos fim */
+
+/* Cabeçalho da página inicio */
+
+header {
+    background-color: black;
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 2px;
+    margin-bottom: 10px;
+}
+
+.cabecalho-h1 {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.cabecalho-secao {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-bottom: 15px;
+}
+
+.cabecalho-elementos {
+    border: 2px solid white;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #111;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Efeito hover */
+.cabecalho-elementos:hover {
+    background-color: #333;
+}
+
+/* Título dentro das caixas */
+.cabecalho-elementos h2 {
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+/* Cabeçalho da página fim */
+
+/* Main da página inicio */
+main {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    min-height: 1000px; 
+}
+
+.ficha-rpg {
+    max-width: 794px;   /* tamanho de uma ficha A4 retrato */
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+}
+
+.barra-preta {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.barra {
+  width: 4px;
+  height: 18px;
+  background-color: black;
+}
+
+.barra-preta input {
+  border: none;
+  border-bottom: 1px solid #000;
+  outline: none;
+}
+
+.main-elementos-ficha {
+    margin-bottom: 30px;
+}
+
+.main-elemento {
+    margin-top: 15px;
+    margin-bottom: 68px;
+}
+
+.main-elemento-nome {
+  white-space: nowrap;
+  font-size: 18px;
+  line-height: 18px;
+}
+
+.campo-linha {
+  flex: 1;
+  border: none;
+  border-bottom: 1px solid #000;
+  background: transparent;
+  outline: none;
+  padding: 2px 4px;
+}
+
+/* Imagem Personagem */
+.imagem-personagem {
+    width: 350px;
+    height: 350px;
+    border: 1px solid #777;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #fff;
+}
+
+.imagem-personagem img {
+    max-width: 100%;
+    max-height: 100%;
+    display: none;
+}
+
+.imagem-label {
+    position: absolute;
+    cursor: pointer;
+    text-align: center;
+    font-size: 21px;
+    color: #333;
+}
+
+.imagem-label input {
+    display: none;
+}
+
+/* Atributos estilo */
+
+.main-atributos {
+    border: 2px solid #000;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px 25px;
+}
+
+.sub-titulo {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.caixinha-preta {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.atributo-x {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.atributo-x input[type="number"] {
+    width: 50px;
+    text-align: center;
+}
+
+.atributo-x input[type="text"] {
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    font-weight: bold;
+}
+
+.nome-atributo {
+    flex: 1;              /* ocupa todo o espaço restante */
+    min-width: 120px;     /* impede de ficar pequeno demais */
+
+    border: none;
+    border-bottom: 2px solid #000;
+    outline: none;
+
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.main-habilidades {
+    border: 2px solid #000;
+    padding: 20px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.secao-02 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
